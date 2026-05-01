@@ -1,0 +1,8 @@
+export { DashboardPage } from './DashboardPage'
+export { ProductsPage }  from './ProductsPage'
+export { InventoryPage } from './InventoryPage'
+export { OrdersPage, InvoicesPage, PurchasePage, CustomersPage, DealsPage, TicketsPage } from './SalesPages'
+export { EmployeesPage } from './EmployeesPage'
+export { AttendancePage }from './AttendancePage'
+export { PayrollPage }   from './PayrollPage'
+export { JournalPage, LedgerPage, ReportsPage, SettingsPage } from './AccountingPages'
